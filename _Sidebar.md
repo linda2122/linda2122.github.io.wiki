@@ -10,7 +10,7 @@
 
 ## 📖 RAG
 * [[RAG/全链路]]
-  * [[LLM/Deepseek/V3]]
+  * [[RAG/链路图]]
 * [[RAG/Embedding]]
   * [[LLM/BGE embedding]]
 * [[RAG/Rerank]]
