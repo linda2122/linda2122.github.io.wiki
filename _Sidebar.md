@@ -8,7 +8,10 @@
   * [[快速上手/Mac安装]]
 * [[快速上手/初始化配置]]
 
-## 📖 LLM
-* [[LLM/Deepseek]]
+## 📖 RAG
+* [[RAG/全链路]]
   * [[LLM/Deepseek/V3]]
-  * [[LLM/Deepseek/R1]]
+* [[RAG/Embedding]]
+  * [[LLM/BGE embedding]]
+* [[RAG/Rerank]]
+  * [[LLM/BGE Rerank]]
